@@ -1,0 +1,13 @@
+{
+  "name": "stamp-plate-register",
+  "version": "1.0.0",
+  "private": true,
+  "description": "旧邮票展整版版式对位器：翻面/转角、戳册封册与两种陈列策略",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}
